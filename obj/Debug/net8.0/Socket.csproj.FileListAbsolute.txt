@@ -1,0 +1,15 @@
+C:\Users\Kenchik\source\repos\Socket\Socket\bin\Debug\net8.0\Socket.exe
+C:\Users\Kenchik\source\repos\Socket\Socket\bin\Debug\net8.0\Socket.deps.json
+C:\Users\Kenchik\source\repos\Socket\Socket\bin\Debug\net8.0\Socket.runtimeconfig.json
+C:\Users\Kenchik\source\repos\Socket\Socket\bin\Debug\net8.0\Socket.dll
+C:\Users\Kenchik\source\repos\Socket\Socket\bin\Debug\net8.0\Socket.pdb
+C:\Users\Kenchik\source\repos\Socket\Socket\obj\Debug\net8.0\Socket.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kenchik\source\repos\Socket\Socket\obj\Debug\net8.0\Socket.AssemblyInfoInputs.cache
+C:\Users\Kenchik\source\repos\Socket\Socket\obj\Debug\net8.0\Socket.AssemblyInfo.cs
+C:\Users\Kenchik\source\repos\Socket\Socket\obj\Debug\net8.0\Socket.csproj.CoreCompileInputs.cache
+C:\Users\Kenchik\source\repos\Socket\Socket\obj\Debug\net8.0\Socket.sourcelink.json
+C:\Users\Kenchik\source\repos\Socket\Socket\obj\Debug\net8.0\Socket.dll
+C:\Users\Kenchik\source\repos\Socket\Socket\obj\Debug\net8.0\refint\Socket.dll
+C:\Users\Kenchik\source\repos\Socket\Socket\obj\Debug\net8.0\Socket.pdb
+C:\Users\Kenchik\source\repos\Socket\Socket\obj\Debug\net8.0\Socket.genruntimeconfig.cache
+C:\Users\Kenchik\source\repos\Socket\Socket\obj\Debug\net8.0\ref\Socket.dll
